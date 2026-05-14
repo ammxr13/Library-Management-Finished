@@ -1,0 +1,5 @@
+A001,Object Oriented Programming,Erich Gamma & Co.,Programming,1
+A002,Software Construction,Bertrand Meyer,IT,2
+B001,Macau,James,Business,2
+BK001,Little Mermaid,Edward,Fiction,3
+BK002,Jimmy Neutron,Nichole,Comic,3
